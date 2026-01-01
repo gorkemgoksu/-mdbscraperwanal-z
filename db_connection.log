@@ -1,0 +1,20 @@
+2025-12-29 21:31:52,936 - ERROR - ---> Connection Failed: bad auth : Authentication failed., full error: {'ok': 0, 'errmsg': 'bad auth : Authentication failed.', 'code': 8000, 'codeName': 'AtlasError'}
+2025-12-29 21:32:31,455 - ERROR - ---> Connection Failed: bad auth : Authentication failed., full error: {'ok': 0, 'errmsg': 'bad auth : Authentication failed.', 'code': 8000, 'codeName': 'AtlasError'}
+2025-12-29 21:35:29,343 - ERROR - ---> Connection Failed: bad auth : Authentication failed., full error: {'ok': 0, 'errmsg': 'bad auth : Authentication failed.', 'code': 8000, 'codeName': 'AtlasError'}
+2025-12-29 21:37:07,352 - ERROR - ---> Connection Failed: bad auth : Authentication failed., full error: {'ok': 0, 'errmsg': 'bad auth : Authentication failed.', 'code': 8000, 'codeName': 'AtlasError'}
+2025-12-29 21:44:04,869 - INFO - --> Connection Successful! Target: IMDb_Archive -> Allcontent
+2025-12-29 21:44:18,374 - INFO - ====== WebDriver manager ======
+2025-12-29 21:44:19,671 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-29 21:44:20,225 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-29 21:44:20,623 - INFO - There is no [win64] chromedriver "143.0.7499.169" for browser google-chrome "143.0.7499" in cache
+2025-12-29 21:44:20,623 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-29 21:44:21,609 - INFO - WebDriver version 143.0.7499.169 selected
+2025-12-29 21:44:21,612 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.169/win32/chromedriver-win32.zip
+2025-12-29 21:44:21,612 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.169/win32/chromedriver-win32.zip
+2025-12-29 21:44:22,086 - INFO - Driver downloading response is 200
+2025-12-29 21:44:27,839 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-29 21:44:28,376 - INFO - Driver has been saved in cache [C:\Users\görkem\.wdm\drivers\chromedriver\win64\143.0.7499.169]
+2026-01-01 16:43:49,676 - INFO - --> Connection Successful! Target: IMDb_Archive -> Allcontent
+2026-01-01 16:45:27,607 - INFO - --> Connection Successful! Target: IMDb_Archive -> Allcontent
+2026-01-01 16:47:34,034 - INFO - --> Connection Successful! Target: IMDb_Archive -> Allcontent
+2026-01-01 16:48:12,566 - INFO - --> Connection Successful! Target: IMDb_Archive -> Allcontent
